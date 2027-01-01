@@ -2,8 +2,6 @@
 
 Static x86 binary recompilation of **Worms Armageddon (`WA.exe` v3.8.1)** to **WebAssembly + WebGPU** using [`recomp-kit`](https://github.com/dogukanduran/recomp-kit).
 
-> **Legal Notice:** This repository contains **zero** copyrighted *Worms Armageddon* binaries, game assets, or lifted code. You must supply your own legally owned copy of *Worms Armageddon* (ISO disc image — any filename).
-
 ---
 
 ## Requirements
@@ -52,3 +50,7 @@ python3 tools/check_publication.py
 ## License
 
 Handwritten files in this repository are [MIT-licensed](LICENSE). `kit/` carries its own license. *Worms Armageddon* and all of its content belong to their respective owners; see [NOTICE](NOTICE).
+
+---
+
+> **Legal Notice:** This repository contains **zero** copyrighted *Worms Armageddon* binaries, game assets, or lifted code. You must supply your own legally owned copy of *Worms Armageddon* (ISO disc image — any filename).
