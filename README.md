@@ -47,4 +47,4 @@ Handwritten files in this repository are [MIT-licensed](LICENSE). `kit/` carries
 
 ## Legal Notice
 
-This repository contains **zero** copyrighted *Worms Armageddon* binaries, game assets, or lifted code. You must supply your own legally owned copy of *Worms Armageddon* (ISO disc image — any filename).
+This repository contains **zero** copyrighted *Worms Armageddon* binaries, game assets, or lifted code. You must supply your own legally owned copy of *Worms Armageddon* (ISO disc image).
