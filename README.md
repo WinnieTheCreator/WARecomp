@@ -18,7 +18,7 @@ Static x86 binary recompilation of **Worms Armageddon (`WA.exe` v3.8.1)** to **W
 ## Build & Run
 
 ```bash
-git clone --recurse-submodules https://github.com/peanemis/WARecomp && cd WARecomp
+git clone --recurse-submodules https://github.com/WinnieTheCreator/WARecomp && cd WARecomp
 python3 -m venv .venv && .venv/bin/pip install -r kit/requirements-dev.txt
 
 # 1. Extract your own Worms Armageddon ISO (any filename) into git-ignored game/ and original/
