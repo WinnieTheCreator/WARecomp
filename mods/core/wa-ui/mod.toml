@@ -1,0 +1,9 @@
+id = "wa.ui"
+name = "WA UI compatibility"
+version = "1.0.0"
+api = 1
+game = "8e81b99249ea235d8210dcca3ea75f46be28bcb9c6f89f186a8340c04cec93f2"
+affects_simulation = false
+
+[plugin]
+path = "wa_ui.so"
